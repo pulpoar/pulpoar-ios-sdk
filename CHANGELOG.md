@@ -3,8 +3,7 @@
 All notable changes to the PulpoAR iOS SDK are listed here. Versions follow semantic versioning.
 
 ## 0.5.1
-SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.1, same engine `PulpoSkinAI` 0.2.0. Try-On is unchanged. No breaking changes.
-- **Diagnostics:** `PulpoSkinAIUIConfiguration.onError` also receives `PulpoSkinAIFaceCheckStall` when the camera runs for 20 seconds without taking the photo, for the app's logs. The UI doesn't show it.
+SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.1, same engine `PulpoSkinAI` 0.2.0. Internal diagnostics only; no API or behavior changes. Try-On is unchanged.
 
 ## 0.5.0
 SkinAI: new product `PulpoSkinAIUI` 0.5.0, and `PulpoSkinAIKit` 0.5.0, both linking engine `PulpoSkinAI` 0.2.0. Try-On is unchanged from 0.4.0 (same binaries). **Breaking** only for apps that `switch` over `PulpoSkinError` exhaustively: it has two new cases.
