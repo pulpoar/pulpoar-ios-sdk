@@ -2,6 +2,10 @@
 
 All notable changes to the PulpoAR iOS SDK are listed here. Versions follow semantic versioning.
 
+## 0.5.1
+SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.1, same engine `PulpoSkinAI` 0.2.0. Try-On is unchanged. No breaking changes.
+- **Diagnostics:** `PulpoSkinAIUIConfiguration.onError` also receives `PulpoSkinAIFaceCheckStall` when the camera runs for 20 seconds without taking the photo, for the app's logs. The UI doesn't show it.
+
 ## 0.5.0
 SkinAI: new product `PulpoSkinAIUI` 0.5.0, and `PulpoSkinAIKit` 0.5.0, both linking engine `PulpoSkinAI` 0.2.0. Try-On is unchanged from 0.4.0 (same binaries). **Breaking** only for apps that `switch` over `PulpoSkinError` exhaustively: it has two new cases.
 - **New `PulpoSkinAIUI`:** PulpoAR's ready-made skin analysis. It shows the opening screen, the project's questionnaire, a guided selfie with live face checks, on-device analysis, and the result: the skin health score, each concern drawn on the photo, and the products and routines Studio recommends. Everything is styled with the project's Studio theme. Use `PulpoSkinAIView(projectKey:configuration:)` in SwiftUI or `PulpoSkinAIViewController` in UIKit. `PulpoSkinAIUIConfiguration` takes the analytics consent (required), the language and the product tap, close, error and event (`PulpoSkinAIEvent`) callbacks. Add `NSCameraUsageDescription`; photos are analyzed on the device and never uploaded.
