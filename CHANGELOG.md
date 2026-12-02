@@ -3,7 +3,7 @@
 All notable changes to the PulpoAR iOS SDK are listed here. Versions follow semantic versioning.
 
 ## 0.5.1
-SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.1, same engine `PulpoSkinAI` 0.2.0. Internal diagnostics only; no API or behavior changes. Try-On is unchanged.
+SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.1, same engine `PulpoSkinAI` 0.2.0. Internal diagnostics; nothing to change in your app. Try-On is unchanged.
 
 ## 0.5.0
 SkinAI: new product `PulpoSkinAIUI` 0.5.0, and `PulpoSkinAIKit` 0.5.0, both linking engine `PulpoSkinAI` 0.2.0. Try-On is unchanged from 0.4.0 (same binaries). **Breaking** only for apps that `switch` over `PulpoSkinError` exhaustively: it has two new cases.
