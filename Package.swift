@@ -43,13 +43,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "PulpoSkinAIKit",
-            url: "https://assets.pulpoar.com/vision/pulpo-sdk/ios/skinai/0.5.0/PulpoSkinAIKit.xcframework.zip",
-            checksum: "a5688439bac102ba005d77cf8767d5cf97e3cb0a78d073ebc695d779985232c5"
+            url: "https://assets.pulpoar.com/vision/pulpo-sdk/ios/skinai/0.5.1/PulpoSkinAIKit.xcframework.zip",
+            checksum: "b47e315d5ae3132ccc5f53e66c03f84b6b32a4eec1f50df427f4f076ed78e1fc"
         ),
         .binaryTarget(
             name: "PulpoSkinAIUI",
-            url: "https://assets.pulpoar.com/vision/pulpo-sdk/ios/skinai/0.5.0/PulpoSkinAIUI.xcframework.zip",
-            checksum: "d69614722ed0bfb7dc9f38057c1c5ed61d70bdf730d0c6a8f2510b0eb661af88"
+            url: "https://assets.pulpoar.com/vision/pulpo-sdk/ios/skinai/0.5.1/PulpoSkinAIUI.xcframework.zip",
+            checksum: "3068032a3e2c96e28ae9a26d6a04c916f6b54cda0276bc983625ea58bcb6b187"
         )
     ]
 )
