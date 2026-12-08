@@ -2,6 +2,9 @@
 
 All notable changes to the PulpoAR iOS SDK are listed here. Versions follow semantic versioning.
 
+## 0.5.2
+SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.2, same engine `PulpoSkinAI` 0.2.0. Fixes the camera frame on iPhone 17 and the result screen layout; nothing to change in your app. Try-On is unchanged.
+
 ## 0.5.1
 SkinAI: `PulpoSkinAIUI` and `PulpoSkinAIKit` 0.5.1, same engine `PulpoSkinAI` 0.2.0. Internal diagnostics; nothing to change in your app. Try-On is unchanged.
 
