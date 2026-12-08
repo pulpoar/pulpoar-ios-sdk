@@ -14,7 +14,6 @@ Native iOS SDK for PulpoAR (face makeup try-on and skin analysis), distributed w
 | --- | --- | --- |
 | `PulpoTryOnUI` | `import PulpoTryOnUI` | Ready-made try-on screens (camera, catalog, looks), themeable. Includes `PulpoTryOnKit` |
 | `PulpoTryOnKit` | `import PulpoTryOnKit` | Try-On SDK without UI: session, camera view, catalog and product application, for your own screens |
-| `PulpoModule` | `import PulpoModule` | Face makeup engine used by the Try-On SDK. Linked automatically by the products above; add it on its own only for an existing direct integration |
 | `PulpoSkinAIUI` | `import PulpoSkinAIUI` | Ready-made skin analysis (questionnaire, guided selfie, result with the skin health score and Studio's recommended products), themed by Studio. Includes `PulpoSkinAIKit` |
 | `PulpoSkinAIKit` | `import PulpoSkinAIKit` | On-device skin analysis of a photo: skin health score, 12 issue scores (0 to 10), masks and visuals. Downloads its models on first use. Links its engine, `PulpoSkinAI` |
 
